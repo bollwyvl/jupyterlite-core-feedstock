@@ -16,7 +16,7 @@ recipe:
 
 source:
   url: https://files.pythonhosted.org/packages/source/j/jupyterlite-core/jupyterlite_core-${{ version }}.tar.gz
-  sha256: d45fb67bca11d6c2cde30bc1c3922b04d38afb22cb8f087867e1e5f60a384f07
+  sha256: db8afe953bda3eab91e86f0ed532f89d226bec9cf080371d6fef5edb78c6ab0e
 
 build:
   number: 0
